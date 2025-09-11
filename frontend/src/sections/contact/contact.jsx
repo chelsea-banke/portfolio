@@ -1,7 +1,7 @@
 export const Contact = ()=>{
     return (
         <section className="h-screen w-full flex" id="contact">
-            <div className="w-1/3 bg-app-gray h-full pt-40 pl-28 text-white relative max-[1000px]:pl-10">
+            <div className="w-1/3 bg-app-gray h-full pt-40 pl-28 text-white relative max-[1000px]:pl-10 max-[400px]:hidden">
                 <h2 className="text-right mr-5 text-5xl font-semibold max-[900px]:text-3xl max-[700px]:text-2xl">Get In</h2>
                 <p className="mt-2 mr-5 text-lg font-light text-justify font-mono max-[900px]:text-xs max-[700px]:text-left">
                     Ready to start a project or just want to say hello? Reach out and let's connect! 
@@ -12,7 +12,7 @@ export const Contact = ()=>{
             </div>
             <div className="flex-1 pl-5 bg-app-yellow h-full pt-40 relative flex flex-col justify-between">
                 <div className="max-[700px]:text-sm">
-                    <h2 className="text-left text-5xl font-semibold max-[900px]:text-3xl  max-[700px]:text-2xl">Touch</h2>
+                    <h2 className="text-left text-5xl font-semibold max-[900px]:text-3xl  max-[700px]:text-2xl"> <span className="hidden max-[400px]:inline" >Get In</span> Touch</h2>
                     <p className="font-mono mt-3"> <b> Tel:</b> (+237) 680-717-839</p>
                     <p className="font-mono"> <b> Email:</b> bankechelsea@gmail.com</p>
                 </div>
