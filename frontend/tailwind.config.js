@@ -13,6 +13,11 @@ module.exports = {
         // This is where you replace the default sans font stack
         sans: ['Montserrat', ...defaultTheme.fontFamily.sans],
       },
+      colors: {
+        'app-gray': '#1E1E1E',
+        'app-yellow': '#fff000',
+        'app-light-gray': '#D9D9D9'
+      },
     },
   },
   plugins: [],

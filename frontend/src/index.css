@@ -3,3 +3,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.text-blend- {
+    text-shadow: 10px 5px 0 #1E1E1E,
+    -10px -5px 0 #1E1E1E;
+}

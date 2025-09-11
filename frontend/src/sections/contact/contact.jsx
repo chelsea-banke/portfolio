@@ -1,0 +1,39 @@
+export const Contact = ()=>{
+    return (
+        <section className="h-screen w-full flex" id="contact">
+            <div className="w-1/3 bg-app-gray h-full pt-40 pl-40 text-white relative">
+                <h2 className="text-right mr-5 text-5xl font-semibold">Get In</h2>
+                <p className="mt-2 mr-5 text-lg font-light text-justify font-mono">
+                    Ready to start a project or just want to say hello? Reach out and let's connect! 
+                    Whether you have a question, want to collaborate, or simply want to chat about new ideas. <br/>looking 
+                    forward to hearing from you and exploring how we can work together to create something amazing!
+                </p>
+                {/* <img src="abstract-2.png" alt="" className="w-100 absolute top-40 right-[-250px]" /> */}
+            </div>
+            <div className="flex-1 pl-5 bg-app-yellow h-full pt-40 relative flex flex-col justify-between">
+                <div>
+                    <h2 className="text-left text-5xl font-semibold">Touch</h2>
+                    <p className="font-mono mt-3"> <b> Tel:</b> (+237) 680-717-839</p>
+                    <p className="font-mono"> <b> Email:</b> bankechelsea@gmail.com</p>
+                </div>
+                <img src="black-rect.png" alt="" className="absolute top-28 right-0" />
+                <div className="w-full border border-app-gray p-5 h-full mt-10">
+                    <div className="flex gap-x-5">
+                        <div className="w-[44%] flex flex-col gap-y-5">
+                            <div className="flex flex-col gap-y-2">
+                                <label htmlFor="">How Shoul I Call You?</label>
+                                <input type="text" className="p-2" placeholder="John Doe" />
+                            </div>
+                            <div className="flex flex-col gap-y-2">
+                                <label htmlFor="">How Can I Contact You?</label>
+                                <input type="text" className="p-2" placeholder="Email or Tel" />
+                            </div>
+                        </div>
+                        <textarea name="" id="" className="flex-1 h-fit p-3 pb-2" rows={6} placeholder="Write Your Message..."></textarea>
+                    </div>
+                    <button className="bg-app-gray text-white px-5 py-2 mt-5 float-right w-[53.5%]">Send Message</button>
+                </div>
+            </div>
+        </section>
+    )
+}
