@@ -18,7 +18,7 @@ function App() {
       <main>
         <Hero/>
         <About/>
-        {/* <Skills/> */}
+        <Skills/>
         {/* <Projects/> */}
         {/* <Contact/> */}
       </main>
