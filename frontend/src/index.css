@@ -4,6 +4,10 @@
 @tailwind components;
 @tailwind utilities;
 
+*{
+    transition: all 0.1s ease-in-out !important;
+}
+
 .dub {
     display: block;
     box-shadow: 25px 25px #1E1E1E;
@@ -12,10 +16,23 @@
 	background-color: #ffee0000; /* base color */
 	background-image: radial-gradient(#1E1E1E 1px, transparent 1px);
 	background-size: 20px 20px; /* spacing between dots */
+    	animation: moveDots 10s linear infinite;
+
 }
 @media screen and (max-width: 700px) {
     .dub {
         display: block;
         box-shadow: 10px 10px #1E1E1E;
     }
+}
+@keyframes moveDots {
+	0% {
+		background-position: 0 0;
+	}
+	50% {
+		background-position: 10px 10px;
+	}
+	100% {
+		background-position: 0 0;
+	}
 }

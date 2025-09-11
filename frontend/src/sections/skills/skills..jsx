@@ -1,7 +1,7 @@
 export const Skills = ()=>{
     const tools = ['html', 'css', 'javascript', 'tailwind', 'react', 'typescript', 'java', 'springboot', 'express', 'postgresql', 'mysql', 'n8n']
     return (
-        <section className="h-screen w-full pb-40 pl-40 flex max-[1000px]:pl-20  max-[700px]:flex-col">
+        <section className="h-screen w-full pb-40 pl-40 flex max-[1000px]:pl-20  max-[700px]:flex-col" id="skills">
             <div className="w-7/12 flex flex-col justify-between max-[700px]:w-full">
                 <div className="flex justify-between">
                     <h2 className="mt-20 [writing-mode:vertical-rl] [text-orientation:upright] text-5xl tracking-[15px]  max-[700px]:text-3xl max-[700px]:font-semibold  max-[700px]:pr-10 max-[700px]:tracking-[35px]">TooLS</h2>
