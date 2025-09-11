@@ -4,7 +4,7 @@ export const Skills = ()=>{
         <section className="h-screen w-full pb-40 pl-40 flex max-[1000px]:pl-20  max-[700px]:flex-col">
             <div className="w-7/12 flex flex-col justify-between max-[700px]:w-full">
                 <div className="flex justify-between">
-                    <h2 className="mt-20 [writing-mode:vertical-rl] [text-orientation:upright] text-5xl tracking-[15px]  max-[700px]:text-3xl max-[700px]:font-semibold  max-[700px]:pr-10">TooLS</h2>
+                    <h2 className="mt-20 [writing-mode:vertical-rl] [text-orientation:upright] text-5xl tracking-[15px]  max-[700px]:text-3xl max-[700px]:font-semibold  max-[700px]:pr-10 max-[700px]:tracking-[35px]">TooLS</h2>
                     <ul className="w-full ml-20 bg-app-light-gray text-2xl px-20 h-fit py-24 flex flex-col gap-5 font-mono max-[1000px]:text-xl max-[1000px]:gap-3 max-[1000px]:px-10  max-[700px]:h-[95%]  max-[700px]:ml-0  max-[700px]:pr-2">
                         <li>Frontend Devlopment</li>
                         <li>Mobile App Dev</li>

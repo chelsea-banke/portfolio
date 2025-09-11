@@ -1,6 +1,6 @@
     export const Hero = () => {
     return (
-        <section className="hero h-screen w-full flex">
+        <section className="hero h-screen w-full flex bg-app-yellow ">
             <div className="w-4/6 bg-app-gray pt-40 px-40 text-white relative  max-[1000px]:px-20  max-[900px]:px-10">
                 <h1 className="text-6xl font-semibold max-[900px]:text-5xl  max-[700px]:text-3xl">Software <br/> Engineer .</h1>
                 <p className="mt-4 text-xl font-mono max-[900px]:text-base max-[900px]:text-justify">Passionate about designing and building scalable applications, and delivering user-focused digital solutions that drive efficiency and impact.</p>
@@ -8,7 +8,7 @@
                 <img src="white-rect.png" className="absolute bottom-20  max-[700px]:bottom-0" alt="" />
                 <img src="abstract-2.png" alt="" className="w-100 absolute right-0 hidden max-[700px]:block" />
             </div>
-            <div className="flex-1 bg-app-yellow py-40 relative dotted-bg">
+            <div className="flex-1 py-40 relative dotted-bg bg-app-yellow">
                 <img src="profile.jpg" alt="" className="w-72 absolute left-[-30%] z-10 max-[900px]:w-40 max-[900px]:left-[-25px] dub" />
                 <img src="abstract.png" alt="" className="w-100 absolute" />
             </div>
