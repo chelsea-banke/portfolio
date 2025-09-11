@@ -34,11 +34,11 @@ export const Projects = ()=>{
             <div className="mt-10 flex flex-col gap-y-20">
                 {project.map(project =>{return (
                     <div className="flex gap-x-10 gap-y-5 max-[900px]:flex-col">
-                        <div className="w-1/3 max-[900px]:w-full">
+                        <div className="w-1/3 max-[900px]:w-full overflow-hidden">
                         {project.poster == "" ?
                             <img src="empty-image.jpg" alt="" className="w-full border" />
                             : 
-                            <img src={project.poster} alt="" className="w-full border" />
+                            <img src={project.poster} alt="" className="w-full border hover:scale-125 hover:cursor-pointer" />
                         }
                         </div>
                         <div className="flex-1">
