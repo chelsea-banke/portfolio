@@ -4,7 +4,19 @@
 @tailwind components;
 @tailwind utilities;
 
-.text-blend- {
-    text-shadow: 10px 5px 0 #1E1E1E,
-    -10px -5px 0 #1E1E1E;
+.dub {
+    display: block;
+    box-shadow: 25px 25px #1E1E1E;
+}
+
+@media screen and (max-width: 700px) {
+    .dub {
+        display: block;
+        box-shadow: 10px 10px #1E1E1E;
+    }
+    .dotted-bg {
+    	background-color: #fff000; /* base color */
+    	background-image: radial-gradient(#1E1E1E 1px, transparent 1px);
+    	background-size: 20px 20px; /* spacing between dots */
+    }
 }

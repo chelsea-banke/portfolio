@@ -17,10 +17,10 @@ function App() {
       <Header/>
       <main>
         <Hero/>
-        <About/>
-        <Skills/>
-        <Projects/>
-        <Contact/>
+        {/* <About/> */}
+        {/* <Skills/> */}
+        {/* <Projects/> */}
+        {/* <Contact/> */}
       </main>
     </>
   )
