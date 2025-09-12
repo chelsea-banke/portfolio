@@ -1,3 +1,5 @@
+import Typewriter from 'typewriter-effect';
+
 export const Skills = ()=>{
     const tools = ['html', 'css', 'javascript', 'tailwind', 'react', 'typescript', 'java', 'springboot', 'express', 'postgresql', 'mysql', 'n8n']
     return (
@@ -13,7 +15,15 @@ export const Skills = ()=>{
                         <li>AI Automation</li>
                     </ul>
                 </div>
-                <h2 className="text-5xl tracking-[50px]  max-[700px]:mb-5 max-[700px]:text-3xl  max-[700px]:font-semibold  max-[700px]:tracking-[30px] max-[400px]:tracking-[20px]">&Skills</h2>
+                <h2 className="text-5xl tracking-[50px]  max-[700px]:mb-5 max-[700px]:text-3xl  max-[700px]:font-semibold  max-[700px]:tracking-[30px] max-[400px]:tracking-[20px]">
+                    <Typewriter
+                        options={{
+                            strings: ["&Skills"],
+                            autoStart: true,
+                            loop: true,
+                        }}
+                    />
+                </h2>
             </div>
             <div className="bg-app-gray flex-1 pr-40 py-20 pl-20 flex flex-wrap gap-5 gap-y-0 max-[1000px]:pl-10 max-[1000px]:pr-20 max-[700px]:gap-y-20 max-[700px]:pr-10">
                 {tools.map(tool => {return (

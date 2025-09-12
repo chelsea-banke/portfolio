@@ -46,13 +46,13 @@ export const Projects = ()=>{
                             <p className="text-white font-mono text-justify mt-2 max-[900px]:text-sm">{project.description}</p>
                             <div className="flex gap-2">
                                 <div className="mt-4 flex gap-4">
-                                    <a href={project.code} className="bg-white px-4 py-1 h-fit">Code</a>
-                                    <a href={project.design} className="bg-white px-4 py-1 h-fit">Design</a>
-                                    <a href={project.live} className="bg-white px-4 py-1 h-fit">Live</a>
+                                    <a href={project.code} className="bg-white px-4 text-sm py-1 h-fit hover:bg-app-gray hover:text-white border">Code</a>
+                                    <a href={project.design} className="bg-white px-4 text-sm py-1 h-fit hover:bg-app-gray hover:text-white border">Design</a>
+                                    <a href={project.live} className="bg-white px-4 text-sm py-1 h-fit hover:bg-app-gray hover:text-white border">Live</a>
                                 </div>
                                 <div className="mt-4">
                                     {project.tools.map(tool => {return (
-                                        <img src={`${tool}.svg`} alt="" className="w-6 inline mr-2"/>
+                                        <img src={`${tool}.svg`} alt="" className="w-6 inline mr-2 hover:scale-110"/>
                                     )})}
                                 </div>
                             </div>
